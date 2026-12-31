@@ -10,9 +10,10 @@
 
 Interaktywny sandbox w jednym pliku HTML do wyczucia, **co tak naprawdę robią macierze z przestrzenią** — bez instalowania czegokolwiek i bez przeklikiwania się przez kilka różnych stron. Projekt powstał pod powtórki przed kolokwium i sesją (w klimacie *3Blue1Brown*), żeby w końcu zobaczyć w głowie wyznacznik, jądro, wektory własne i rozkład $A = P \cdot D \cdot P^{-1}$.
 
-> [NOTE]
-> **OD SIEBIE NIE AI:** To roboczy, *vibe-coded* projekt robiony z pomocą AI pod własne powtórki. Traktujcie go jako narzędzie do budowania intuicji, a nie nieomylny zamiennik wykładu czy zbioru zadań. Raczej liczy dobrze, ale za każdy przypadek brzegowy głową nie ręczę — jak wyłapiecie buga w rachunkach albo interfejsie, dajcie znać (albo wrzućcie Issue / PR) albo napiszcie na priv. **Gdy komuś się spodoba projekt i będzie chciał się podzielić jakimś feedbackiem lub ma jakiś pomysł na rozwój to napiszcie w *Discussions* lub gdziekowiek, co myślicie, będę mega wdzięczny 🙏**
+> [!NOTE]
+>  **OD SIEBIE NIE AI:** To roboczy, *vibe-coded* projekt robiony z pomocą AI pod własne powtórki. Traktujcie go jako narzędzie do budowania intuicji, a nie nieomylny zamiennik wykładu czy zbioru zadań. Raczej liczy dobrze, ale za każdy przypadek brzegowy głową nie ręczę — jak wyłapiecie buga w rachunkach albo interfejsie, dajcie znać (albo wrzućcie Issue / PR) albo napiszcie na priv. **Gdy komuś się spodoba projekt i będzie chciał się podzielić jakimś feedbackiem to napiszcie na priv, co myślicie, będę mega wdzięczny 🙏**
 
+---
 ## Jak to odpalić?
 
 1. **Online (GitHub Pages):** kliknij przycisk **VISIT SITE** na samej górze albo wejdź bezpośrednio tutaj:
