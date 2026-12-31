@@ -25,10 +25,11 @@ Interaktywny sandbox w jednym pliku HTML do wyczucia, **co tak naprawdę robią 
 
 | Akcja | Jak to działa |
 | :--- | :--- |
-| **Przeciąganie wektora** $\mathbf{u}$ | Złap za końcówkę złotego wektora bezpośrednio na wykresie (działa w Galerii i w Diagonalizacji) |
+| **Przeciąganie wektora** $\mathbf{u}$ | Złap za końcówkę żółtego wektora bezpośrednio na wykresie (działa w Galerii i w Diagonalizacji) |
 | **Magnetyczny Snap** | Suwaki same łapią ładne wartości (np. kąty co $15^\circ$, ułamki $0.25$); przytrzymanie `Shift` wyłącza przyciąganie |
+| **Klawiatura** | `Tab` wybiera suwak, strzałki zmieniają wartość, `Page Up` / `Page Down` robią większy krok, `Home` / `End` skaczą na końce |
 | **Cofanie kroków** | Skrót `Ctrl+Z` (lub przycisk cofania) zdejmuje ostatnio złożoną macierz w Galerii |
-| **Przerzucanie macierzy** | Przyciski przenoszą aktualną macierz w obie strony między Galerią, Diagonalizacją i Lorentzem |
+| **Przerzucanie macierzy** | Przyciski przenoszą aktualną macierz w obie strony między Galerią a Diagonalizacją, a z Lorentza do obu tych zakładek |
 
 ## Co jest w środku?
 
@@ -38,11 +39,11 @@ Aplikacja składa się z **3 zakładek** spiętych jednym górnym menu:
 
 Piaskownica do klikania klasycznych przekształceń liniowych na $\mathbb{R}^2$:
 
-* **8 gotowych trybów:** obrót $90^\circ$ (geometryczna jednostka urojona $i$), dowolny obrót o kąt $\theta$, ścinanie (*shear* poziome i pionowe), odbicie lustrzane, rzut z regulowanym $\lambda$ (klasyczna macierz z jedną jedynką), ścisk zachowujący pole, spirala ($a + bi$) oraz **własna macierz** (możesz ręcznie wpisać dowolne współczynniki).
-* **Składanie i cofanie kroków:** klikaj przycisk zastosowania kolejnego kroku ($\times M$), odwracaj macierzą $M^{-1}$, cofaj przez `Ctrl+Z` i obserwuj duchy kolejnych potęg $M^k$ oraz ścieżkę złotego wektora $\mathbf{u}$ (wraz z podglądem jego współrzędnych po każdym kroku).
+* **7 gotowych trybów:** obrót o dowolny kąt $\theta$ (dla $90^\circ$ to geometryczna jednostka urojona $i$), ścinanie (*shear* poziome i pionowe), odbicie lustrzane, rzut z regulowanym $\lambda$ (klasyczna macierz z jedną jedynką), ścisk zachowujący pole, spirala ($a + bi$) oraz **własna macierz** (możesz ręcznie wpisać dowolne współczynniki).
+* **Składanie i cofanie kroków:** klikaj **Zastosuj M**, odwracaj macierzą $M^{-1}$, cofaj przez `Ctrl+Z` i obserwuj ślady kolejnych potęg $M^k$ oraz ścieżkę żółtego wektora $\mathbf{u}$ (wraz z podglądem jego współrzędnych po każdym kroku).
 * **Litera `F` w kwadracie jednostkowym:** od razu widać, kiedy płaszczyzna odbija się lustrzanie ($\det M < 0$) albo spłaszcza na prostą ($\det M = 0$).
-* **Własności na żywo (TAK / NIE):** podgląd $\det M$, $\mathrm{tr}(M)$, rzędu, wymiaru obrazu i jądra, wartości własnych oraz plakietek dla *monomorfizmu*, *epimorfizmu*, *izomorfizmu*, *diagonalizowalności nad* $\mathbb{R}$, *zachowania pola* oraz *kątów i długości* — z przełącznikiem między samą macierzą `M` a całym złożeniem `M_razem`.
-* **Pełna kontrola animacji:** prędkość od $0.1$ do $4.0$, tryb pętli oraz suwak postępu $t$.
+* **Własności na żywo (✓ tak / ✗ nie):** podgląd $\det M$, $\mathrm{tr}(M)$, rzędu, wymiaru obrazu i jądra, wartości własnych oraz odpowiedzi tak/nie dla *monomorfizmu*, *epimorfizmu*, *izomorfizmu*, *diagonalizowalności nad* $\mathbb{R}$, *zachowania pola* oraz *kątów i długości* — z przełącznikiem między samą macierzą `M` a całym złożeniem.
+* **Pełna kontrola animacji:** prędkość od $0.1$ do $4.0$, tryb pętli oraz suwak postępu $t$ (prędkość i pętla są pod przyciskiem **Prędkość i widok** na dole ekranu).
 
 ### 2. Diagonalizacja ($A = P \cdot D \cdot P^{-1}$)
 
@@ -57,7 +58,7 @@ Dodatkowo w module znajdziesz:
 * **4 sprawdzone presety:** symetryczna z obrotem $45^\circ$, skośne rozciąganie, skośna z odbiciem ($\lambda_2 < 0$) oraz spłaszczenie ($\lambda_2 = 0$, czyli diagonalizowalne, ale bez izomorfizmu),
 * **Przełącznik potęgi:** porównanie $k = 1$ ($A$) oraz $k = 2$ ($A^2$),
 * **Ślad wektora testowego $\mathbf{u}$:** podgląd współrzędnych po każdym kroku + przycisk `u = v1`, który pokazuje, że wektor własny nigdy nie schodzi ze swojej prostej,
-* **Dwukierunkową integrację z Galerią:** wyślesz tu dowolną macierz przyciskiem **Analizuj w Diagonalizacji**, pobierzesz ją przez **Z Galerii 2x2** albo odeślesz z powrotem przez **Otwórz w Galerii 2x2**. Jeśli macierz nie jest diagonalizowalna nad $\mathbb{R}$ (np. ścinanie lub obrót $90^\circ$), prawy wykres pokaże dokładny powód.
+* **Dwukierunkową integrację z Galerią:** wyślesz tu dowolną macierz przyciskiem **Analizuj w diagonalizacji**, pobierzesz ją przez **Macierz z galerii** albo odeślesz z powrotem przez **Otwórz w galerii**. Jeśli macierz nie jest diagonalizowalna nad $\mathbb{R}$ (np. ścinanie lub obrót $90^\circ$), prawy wykres pokaże dokładny powód.
 
 ### 3. Transformacja Lorentza — *bonus / prototyp*
 
@@ -70,10 +71,10 @@ Dodatek wrzucony przy okazji jako pomost między algebrą liniową a szczególn�
 
 ## 4 rzeczy, które warto wyklikać przed kolokwium
 
-1. **Pułapka: izomorfizm $\neq$ diagonalizowalność.** W Galerii wybierz **Ścinanie** ($\det M = 1$, więc jest izomorfizmem), a potem kliknij **Analizuj w Diagonalizacji** — zobaczysz na żywo, że brakuje drugiego niezależnego wektora własnego. Ten sam test zrób dla **Obrotu** $90^\circ$.
+1. **Pułapka: izomorfizm $\neq$ diagonalizowalność.** W Galerii wybierz **Ścinanie** ($\det M = 1$, więc jest izomorfizmem), a potem kliknij **Analizuj w diagonalizacji** — zobaczysz na żywo, że brakuje drugiego niezależnego wektora własnego. Ten sam test zrób dla **Obrotu** $90^\circ$.
 2. **Macierz z jedną jedynką nie obraca.** Wybierz **Rzut**, sprawdź jak cały kierunek prostopadły ($\ker M$) znika do punktu $(0, 0)$, a $\det M = 0$ od razu wyłącza mono-, epi- i izomorfizm.
-3. **Wektor własny zostaje na swojej prostej.** W zakładce **Diagonalizacja** kliknij przycisk `u = v1` i puść animację — złoty wektor będzie się tylko wydłużał, kurczył albo odbijał, ale nigdy nie zboczy z kierunku.
-4. **Potęgi jednostki urojonej $i$.** Przy **Obrocie** $90^\circ$ w Galerii kliknij 4 razy zastosowanie kolejnego kroku ($\times M$) — zobaczysz pełny cykl $i \to -1 \to -i \to 1$.
+3. **Wektor własny zostaje na swojej prostej.** W zakładce **Diagonalizacja** kliknij przycisk `u = v1` i puść animację — żółty wektor będzie się tylko wydłużał, kurczył albo odbijał, ale nigdy nie zboczy z kierunku.
+4. **Potęgi jednostki urojonej $i$.** Przy **Obrocie** $90^\circ$ w Galerii kliknij 3 razy **Zastosuj M** (pierwszy obrót jest już wykonany) — zobaczysz pełny cykl $i \to -1 \to -i \to 1$.
 
 ## Plany po sesji
 
